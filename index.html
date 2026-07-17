@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ana Beatriz Souza · Fisioterapia Manual & Bem-Estar</title>
+<meta name="description" content="Massagem terapêutica, liberação miofascial, drenagem linfática, massagem relaxante e ventosaterapia. Agende sua sessão pelo WhatsApp.">
+
+<!--
+  ===========================================================
+  COMO PERSONALIZAR ESTE SITE — leia antes de publicar
+  ===========================================================
+  1) Troque o nome "Ana Beatriz Souza" (é só um exemplo) pelo seu,
+     em toda a página — busque por "Ana Beatriz".
+  2) Troque o número do WhatsApp: procure por "55XXXXXXXXXXX"
+     (use o padrão 55 + DDD + número, só dígitos) em TODOS os
+     links wa.me deste arquivo.
+  3) Troque as fotos: as caixas da seção "Ambiente" e o retrato
+     da seção "Sobre" estão com fundo em degradê como placeholder.
+     Substitua por <img src="suas-fotos/..."> quando tiver as fotos.
+  4) Endereço, bairro e horários: procure a seção "Contato".
+  ===========================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="topo">
+  <div class="wrap header-inner">
+    <a href="#topo" class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="20" cy="30" rx="12" ry="4.5" fill="currentColor" opacity="0.18"/>
+          <ellipse cx="20" cy="21" rx="9" ry="3.6" fill="currentColor" opacity="0.32"/>
+          <ellipse cx="20" cy="13.5" rx="6" ry="2.8" fill="currentColor" opacity="0.55"/>
+        </svg>
+      </span>
+      <span class="logo-text">Ana Beatriz Souza<em>Fisioterapia Manual</em></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#ambiente">Ambiente</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <a class="btn btn-whatsapp btn-small" target="_blank" rel="noopener"
+       href="https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%2C%20Ana!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o.">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.35 12.75L3.5 20.5l4.4-1.13A8.5 8.5 0 1 0 12 3.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M8.7 8.6c.2-.5.4-.5.6-.5h.5c.15 0 .35 0 .5.4.2.5.6 1.5.65 1.6.05.15.1.3 0 .5-.1.2-.15.3-.3.45-.15.15-.3.3-.15.6.15.3.7 1.2 1.5 1.9.9.85 1.7 1.15 2 1.3.3.15.5.1.65-.05.15-.15.6-.7.75-.9.15-.25.3-.2.5-.1.2.05 1.3.6 1.5.7.2.1.35.15.4.25.05.1.05.6-.15 1.15-.2.55-1.15 1.05-1.6 1.1-.4.05-.9.1-3-1-2.5-1.15-4.1-3.9-4.25-4.1-.15-.2-1.1-1.45-1.1-2.75 0-1.3.7-1.95.9-2.2Z" fill="currentColor"/></svg>
+      Agendar
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-breath" aria-hidden="true">
+    <span class="ring ring-1"></span>
+    <span class="ring ring-2"></span>
+    <span class="ring ring-3"></span>
+  </div>
+
+  <div class="wrap hero-inner reveal">
+    <p class="eyebrow">Fisioterapia Manual · Terapias do Corpo</p>
+    <h1>Espaço para o corpo <em>respirar,</em><br> desacelerar e se recuperar.</h1>
+    <p class="hero-lede">
+      Atendimento individual e humano, com técnicas manuais para aliviar dores,
+      reduzir tensões e devolver ao corpo seu ritmo natural — do pós-operatório
+      ao simples cuidado de se pausar.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-whatsapp" target="_blank" rel="noopener"
+         href="https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%2C%20Ana!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o.">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.35 12.75L3.5 20.5l4.4-1.13A8.5 8.5 0 1 0 12 3.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M8.7 8.6c.2-.5.4-.5.6-.5h.5c.15 0 .35 0 .5.4.2.5.6 1.5.65 1.6.05.15.1.3 0 .5-.1.2-.15.3-.3.45-.15.15-.3.3-.15.6.15.3.7 1.2 1.5 1.9.9.85 1.7 1.15 2 1.3.3.15.5.1.65-.05.15-.15.6-.7.75-.9.15-.25.3-.2.5-.1.2.05 1.3.6 1.5.7.2.1.35.15.4.25.05.1.05.6-.15 1.15-.2.55-1.15 1.05-1.6 1.1-.4.05-.9.1-3-1-2.5-1.15-4.1-3.9-4.25-4.1-.15-.2-1.1-1.45-1.1-2.75 0-1.3.7-1.95.9-2.2Z" fill="currentColor"/></svg>
+        Marcar sessão no WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+    </div>
+  </div>
+
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C 240,90 480,0 720,30 C 960,60 1200,10 1440,45 L1440,90 L0,90 Z"></path>
+  </svg>
+</section>
+
+<!-- ================= SOBRE ================= -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-inner">
+    <div class="sobre-media reveal">
+      <div class="portrait" role="img" aria-label="Retrato de Ana Beatriz Souza — substitua por uma foto real">
+        <span class="portrait-tag">foto aqui</span>
+      </div>
+      <div class="cairn" aria-hidden="true">
+        <svg viewBox="0 0 90 130" fill="none">
+          <ellipse cx="45" cy="118" rx="34" ry="11" fill="currentColor" opacity="0.9"/>
+          <ellipse cx="47" cy="88" rx="25" ry="9" fill="currentColor" opacity="0.72"/>
+          <ellipse cx="42" cy="62" rx="18" ry="7.5" fill="currentColor" opacity="0.55"/>
+          <ellipse cx="46" cy="40" rx="11" ry="5" fill="currentColor" opacity="0.4"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="sobre-texto reveal">
+      <p class="eyebrow">Sobre</p>
+      <h2>Cuidado técnico, toque presente.</h2>
+      <p>
+        Sou fisioterapeuta e trabalho com terapias manuais há mais de oito anos,
+        unindo fundamentação clínica a uma escuta atenta de cada corpo que chega
+        até mim. Acredito que a recuperação física passa também por desacelerar
+        — por isso cada sessão é pensada como um espaço só seu, sem pressa.
+      </p>
+      <p>
+        Atendo pacientes em recuperação pós-operatória, pessoas com dores
+        crônicas de origem postural e quem simplesmente precisa de uma pausa
+        para o corpo e a mente. Cada plano de cuidado é individual.
+      </p>
+      <ul class="credenciais">
+        <li>Fisioterapeuta — CREFITO nº 000000-F</li>
+        <li>Especialista em Drenagem Linfática Pós-Cirúrgica</li>
+        <li>Formação em Ventosaterapia e Liberação Miofascial</li>
+      </ul>
+    </div>
+  </div>
+
+  <svg class="wave wave-alt" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,50 C 240,0 480,90 720,55 C 960,20 1200,70 1440,35 L1440,90 L0,90 Z"></path>
+  </svg>
+</section>
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <p class="eyebrow center">Serviços</p>
+    <h2 class="center">Técnicas manuais para cada necessidade do corpo</h2>
+    <p class="section-lede center">
+      Todas as sessões são individuais e ajustadas ao seu momento — seja alívio
+      de dor, recuperação pós-cirúrgica ou simplesmente uma pausa merecida.
+    </p>
+
+    <div class="servicos-grid">
+
+      <article class="card reveal">
+        <span class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M14 26V13a2.5 2.5 0 0 1 5 0v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M19 22v-8a2.5 2.5 0 0 1 5 0v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M24 22v-6a2.5 2.5 0 0 1 5 0v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M29 25v-3a2.5 2.5 0 0 1 5 0v10c0 6-4.5 10.5-10.5 10.5-3.4 0-5.7-1-8-3.3l-6.5-6.7a2.3 2.3 0 0 1 3.2-3.3L14 30.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <h3>Massagem Terapêutica <span>(Clínica)</span></h3>
+        <p>Técnica manual voltada ao alívio de tensões, dores musculares e
+          restrições de movimento, com avaliação e abordagem individual.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M6 16c4-6 8 6 12 0s8 6 12 0 8 6 12 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M6 26c4-6 8 6 12 0s8 6 12 0 8 6 12 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M6 36c4-6 8 6 12 0s8 6 12 0 8 6 12 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Liberação Miofascial</h3>
+        <p>Trabalho manual sobre a fáscia para liberar tensões profundas,
+          melhorar a mobilidade e restaurar o equilíbrio postural.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 6c6 8 12 15.5 12 22.5A12 12 0 1 1 12 28.5C12 21.5 18 14 24 6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 30c0 3.5 2.7 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Drenagem Linfática Manual <span>(Terapêutica e Pós-Operatória)</span></h3>
+        <p>Estímulo suave do sistema linfático para reduzir edemas, otimizar
+          a recuperação pós-cirúrgica e promover leveza ao corpo.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 42c9-2 15-9 15-18 0-8-6-14-15-18-9 4-15 10-15 18 0 9 6 16 15 18Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 42V16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Massagem Relaxante <span>(Anti-estresse)</span></h3>
+        <p>Toques calmos e envolventes que aliviam o estresse acumulado,
+          acalmam o sistema nervoso e renovam as energias.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="18" cy="20" r="9" stroke="currentColor" stroke-width="1.5"/><circle cx="31" cy="27" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M18 13v2M31 20v2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </span>
+        <h3>Ventosaterapia</h3>
+        <p>Técnica milenar por sucção que estimula a circulação, relaxa a
+          musculatura profunda e favorece a sensação de leveza no corpo.</p>
+      </article>
+
+      <article class="card card-cta reveal">
+        <h3>Não sabe qual técnica é ideal para você?</h3>
+        <p>Me conta o que você está sentindo e eu te ajudo a escolher o
+          melhor caminho de cuidado.</p>
+        <a class="btn btn-whatsapp btn-small" target="_blank" rel="noopener"
+           href="https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%2C%20Ana!%20N%C3%A3o%20sei%20qual%20servi%C3%A7o%20%C3%A9%20ideal%20pra%20mim%2C%20pode%20me%20ajudar%3F">
+          Conversar no WhatsApp
+        </a>
+      </article>
+
+    </div>
+  </div>
+
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C 240,90 480,0 720,30 C 960,60 1200,10 1440,45 L1440,90 L0,90 Z"></path>
+  </svg>
+</section>
+
+<!-- ================= AMBIENTE / PORTFÓLIO ================= -->
+<section class="ambiente" id="ambiente">
+  <div class="wrap">
+    <p class="eyebrow center">Ambiente</p>
+    <h2 class="center">Um espaço pensado para o seu bem-estar</h2>
+    <p class="section-lede center">
+      Substitua as imagens abaixo pelas fotos reais do seu consultório —
+      cada bloco já está pronto para receber uma imagem.
+    </p>
+
+    <div class="galeria">
+      <figure class="foto foto-a reveal"><figcaption>Sala de atendimento</figcaption></figure>
+      <figure class="foto foto-b reveal"><figcaption>Kit de ventosaterapia</figcaption></figure>
+      <figure class="foto foto-c reveal"><figcaption>Ambiente de relaxamento</figcaption></figure>
+      <figure class="foto foto-d reveal"><figcaption>Detalhes do cuidado</figcaption></figure>
+      <figure class="foto foto-e reveal"><figcaption>Recepção</figcaption></figure>
+      <figure class="foto foto-f reveal"><figcaption>Materiais utilizados</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section class="depoimentos">
+  <div class="wrap">
+    <div class="depo-grid">
+      <blockquote class="reveal">
+        <p>"Saí da primeira sessão de liberação miofascial com uma leveza que
+          não sentia há meses. Um cuidado muito além da técnica."</p>
+        <cite>— Paciente, sessão de Liberação Miofascial</cite>
+      </blockquote>
+      <blockquote class="reveal">
+        <p>"Fiz a drenagem no pós-operatório e o acompanhamento foi essencial
+          pra minha recuperação. Recomendo de olhos fechados."</p>
+        <cite>— Paciente, Drenagem Pós-Operatória</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section class="contato" id="contato">
+  <svg class="wave wave-alt wave-top" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,50 C 240,0 480,90 720,55 C 960,20 1200,70 1440,35 L1440,90 L0,90 Z"></path>
+  </svg>
+
+  <div class="wrap contato-inner reveal">
+    <p class="eyebrow">Contato</p>
+    <h2>Vamos agendar sua sessão?</h2>
+    <p class="section-lede">
+      Me chame no WhatsApp e conte um pouco sobre o que você está sentindo —
+      respondo o quanto antes para encontrarmos o melhor horário.
+    </p>
+
+    <a class="btn btn-whatsapp btn-large" target="_blank" rel="noopener"
+       href="https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%2C%20Ana!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o.">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.35 12.75L3.5 20.5l4.4-1.13A8.5 8.5 0 1 0 12 3.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M8.7 8.6c.2-.5.4-.5.6-.5h.5c.15 0 .35 0 .5.4.2.5.6 1.5.65 1.6.05.15.1.3 0 .5-.1.2-.15.3-.3.45-.15.15-.3.3-.15.6.15.3.7 1.2 1.5 1.9.9.85 1.7 1.15 2 1.3.3.15.5.1.65-.05.15-.15.6-.7.75-.9.15-.25.3-.2.5-.1.2.05 1.3.6 1.5.7.2.1.35.15.4.25.05.1.05.6-.15 1.15-.2.55-1.15 1.05-1.6 1.1-.4.05-.9.1-3-1-2.5-1.15-4.1-3.9-4.25-4.1-.15-.2-1.1-1.45-1.1-2.75 0-1.3.7-1.95.9-2.2Z" fill="currentColor"/></svg>
+      Chamar no WhatsApp
+    </a>
+
+    <div class="contato-info">
+      <div>
+        <h4>Endereço</h4>
+        <p>Rua das Acácias, 120 — sala 4<br>Simões Filho, BA</p>
+      </div>
+      <div>
+        <h4>Horários</h4>
+        <p>Segunda a sexta — 8h às 19h<br>Sábado — 8h às 12h</p>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <p>Consultório e domicílio<br>(consulte disponibilidade)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="ano"></span> Ana Beatriz Souza · Fisioterapia Manual</span>
+    <span>CREFITO nº 000000-F</span>
+  </div>
+</footer>
+
+<!-- Botão flutuante WhatsApp -->
+<a class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"
+   href="https://wa.me/55XXXXXXXXXXX?text=Ol%C3%A1%2C%20Ana!%20Gostaria%20de%20agendar%20uma%20sess%C3%A3o.">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.35 12.75L3.5 20.5l4.4-1.13A8.5 8.5 0 1 0 12 3.5Z" stroke="currentColor" stroke-width="1.6"/><path d="M8.7 8.6c.2-.5.4-.5.6-.5h.5c.15 0 .35 0 .5.4.2.5.6 1.5.65 1.6.05.15.1.3 0 .5-.1.2-.15.3-.3.45-.15.15-.3.3-.15.6.15.3.7 1.2 1.5 1.9.9.85 1.7 1.15 2 1.3.3.15.5.1.65-.05.15-.15.6-.7.75-.9.15-.25.3-.2.5-.1.2.05 1.3.6 1.5.7.2.1.35.15.4.25.05.1.05.6-.15 1.15-.2.55-1.15 1.05-1.6 1.1-.4.05-.9.1-3-1-2.5-1.15-4.1-3.9-4.25-4.1-.15-.2-1.1-1.45-1.1-2.75 0-1.3.7-1.95.9-2.2Z" fill="currentColor"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
